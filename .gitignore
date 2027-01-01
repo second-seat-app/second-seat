@@ -1,0 +1,5 @@
+/dist/
+/freerdp/
+/seat.json
+/SecondSeatSetup.exe
+__pycache__/
